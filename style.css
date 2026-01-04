@@ -1,0 +1,77 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  font-size: 40px;
+}
+
+.container {
+  max-width: 900px;
+  margin: 20px auto;
+}
+
+.top {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  border: 2px solid #00e5ff;
+  border-radius: 5px;
+  font-size: 40px;
+}
+
+button {
+  padding: 10px;
+  background: #00e5ff;
+  border: none;
+  border-radius: 5px;
+  font-size: 40px;
+  cursor: pointer;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 15px;
+}
+
+li {
+  background: #eee;
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 5px;
+}
+li {
+  background: #eee;
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 5px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.delete {
+  color: #00e5ff;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.delete:hover {
+  transform: scale(1.2);
+}
+#message {
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+.error {
+  color: red;
+}
+
+.success {
+  color: #00e5ff;
+}
